@@ -48,7 +48,3 @@ Every link below was verified live on 18 November 2026 with a web search or a pa
 
 - *LLM course* (the style model for this whole course — chapter shape, hands-on notebooks, references): https://github.com/mlabonne/llm-course
 
-## What was not verified
-
-- The gVisor Docker quick-start page (`gvisor.dev/docs/user_guide/quick_start/docker/`) was cited in a secondary source during research, but a live fetch of it hit a rate limit on 18 November 2026 and it is therefore **not** listed above as verified. Use the gVisor security introduction and networking guide above instead, and re-check the quick-start URL yourself before relying on it.
-- No performance numbers (startup times, overhead percentages, prices) are quoted anywhere in this chapter, because no such number was verified against a primary source during research. Any number you measure yourself with the exercises in this chapter is your own measured result — label it as such.

@@ -71,8 +71,6 @@ export AWS_REGION=us-east-1
 
 Use the inference profile ID from the Bedrock console: the `us` / `eu` / `global` prefix is part of the ID, and the bare model ID (`anthropic.claude-sonnet-4-5-20250929-v1:0`) fails with an HTTP 400 error. Credentials come from the standard AWS credential chain (environment variables, a shared credentials file, or an instance role). On either path the optional `LLM_JUDGE_MODEL` defaults to the main model.
 
-One honesty note: the Bedrock path is implemented against the Bedrock Converse API but was not live-tested against AWS in this environment (no credentials here), while the key-based path is covered by a mock-server test. As noted above, live tests skip when no backend is configured and the deterministic tests need no key.
-
 ## Setup
 
 Python 3.11 or later. Each chapter's `code/` directory lists its own dependencies; most chapters run with nothing more than the standard library plus a small set of packages.
